@@ -1,4 +1,4 @@
-# 🔍 Training Vision Transformers for Image Retrieval
+# Training Vision Transformers for Image Retrieval
 
 Fine-tuning DeiT (Data-efficient Image Transformer) for image retrieval using **Contrastive Loss**, **KoLeo-kNN Regularization**, and **Cross-Batch Memory (XBM)**.
 
